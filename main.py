@@ -53,3 +53,5 @@ v4 = Voiture("DD111", "BMW", "X5")
 parc.entrerVoiture(v1)
 parc.entrerVoiture(v2)
 parc.entrerVoiture(v3)
+
+parc.sortirVoiture(v2)

@@ -10,3 +10,22 @@ class Voiture:
 
     def __str__(self):
         return self.afficher_info()
+    
+class Parc:
+
+    def __init__(self, capacite):
+        self.capacite = capacite
+        self.voitures = []
+    
+    def entrerVoiture(self, voiture):
+
+        if voiture in self.voitures:
+            print("La voiture existe déjà dans le parc")
+            return
+
+        if len(self.voitures) >= self.capacite:
+            print("Le parc est plein")
+            return
+
+        self.voitures.append(voiture)
+        print("Voiture ajoutée au parc")

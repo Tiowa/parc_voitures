@@ -45,3 +45,7 @@ class Parc:
         return self.capacite - len(self.voitures)
     
 parc = Parc(3)
+v1 = Voiture("AA123", "Toyota", "Corolla")
+v2 = Voiture("BB456", "Honda", "Civic")
+v3 = Voiture("CC789", "Ford", "Focus")
+v4 = Voiture("DD111", "BMW", "X5")
